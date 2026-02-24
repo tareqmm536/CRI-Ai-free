@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تلقين Gemini مجاني</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">تلقين Gemini</div>
+      <ul class="nav-links">
+        <li><a href="#tool">الأداة</a></li>
+        <li><a href="#about">عن الموقع</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <h1>حوّل وصفك البسيط إلى برومبت احترافي بالذكاء الاصطناعي</h1>
+      <p>موقع مجاني بالكامل يستخدم Gemini لمساعدتك في هندسة الأوامر.</p>
+      <a href="#tool" class="btn-primary">ابدأ الآن</a>
+    </div>
+  </header>
+
+  <section id="tool" class="section tool-section">
+    <h2>جرب الأداة الآن</h2>
+    <div class="tool-grid">
+      <div class="tool-input">
+        <label for="idea">اكتب فكرتك بالعربي</label>
+        <textarea id="idea" placeholder="مثال: أبغى برومبت يخلّي الذكاء الاصطناعي يكتب لي خطة محتوى لحساب إنستغرام عن الكتب..."></textarea>
+
+        <label for="goal">نوع الاستخدام</label>
+        <select id="goal">
+          <option value="content">كتابة محتوى</option>
+          <option value="image">توليد صور</option>
+          <option value="code">برمجة وكود</option>
+          <option value="analyze">تحليل / تلخيص</option>
+          <option value="other">استخدام عام</option>
+        </select>
+
+        <label for="tone">نبرة البرومبت</label>
+        <select id="tone">
+          <option value="professional">رسمية واحترافية</option>
+          <option value="friendly">ودّية وبسيطة</option>
+          <option value="creative">إبداعية</option>
+          <option value="technical">تقنية</option>
+        </select>
+
+        <button id="generateBtn" class="btn-primary">توليد برومبت عبر Gemini</button>
+        <p class="warning">
+          لا تستخدم هذا الملف كما هو في الإنتاج مع المفتاح مكشوفًا؛ الأفضل تخزينه في خادم أو Functions.
+        </p>
+      </div>
+
+      <div class="tool-output">
+        <label for="output">البرومبت النهائي (انسخه واستعمله في أي AI)</label>
+        <textarea id="output" readonly placeholder="النتيجة ستظهر هنا بعد الاتصال بـ Gemini..."></textarea>
+        <button id="copyBtn" class="btn-secondary">نسخ البرومبت</button>
+        <p id="status" class="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>عن الموقع</h2>
+    <p>
+      هذا الموقع مثال تعليمي مفتوح المصدر يوضح كيفية استخدام Gemini API لهندسة الأوامر (Prompt Engineering)
+      من خلال واجهة عربية بسيطة. يمكنك تعديل الكود كما تشاء وإعادة رفعه باسمك.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>كود مجاني للاستخدام والتعديل. يُنصح بإخفاء مفتاح الـ API في خادم آمن عند الاستخدام الفعلي.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
